@@ -156,13 +156,7 @@ Through this project, I gained practical experience with:
 - Configure HTTPS using a domain and SSL certificate.
 - Explore deployment using Kubernetes.
 
-## 👨‍💻 Author
 
-**Venky HM**
-
-MCA Student | Aspiring DevOps Engineer
-
-GitHub: [Venky0426](https://github.com/Venky0426)
 
 ---
 
